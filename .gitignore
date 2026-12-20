@@ -1,0 +1,29 @@
+build/
+.gradle/
+*.class
+*.log
+*.tmp
+.idea/
+*.iml
+
+# Gradle wrapper duplicates
+gradle/wrapper/wrapper/
+
+# Build artifacts in exec-code
+exec-code/windows-shellcode/*.o
+exec-code/windows-shellcode/*.exe
+exec-code/windows-shellcode/*.bin
+exec-code/windows-shellcode/*.dll
+exec-code/windows-x86/*.o
+exec-code/windows-x86/*.exe
+exec-code/windows-x86/*.bin
+exec-code/windows-x86/*.dll
+exec-code/linux/*.o
+exec-code/linux/ntp_beacon_linux_x64.so
+exec-code/linux/test_agent
+
+# Windows DLL build artifacts (intermediate)
+exec-code/windows/obj/
+exec-code/windows/obj_x86/
+exec-code/windows/*.dll
+exec-code/windows/*.exe
