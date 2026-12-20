@@ -133,17 +133,17 @@ Download the latest JAR from [Releases](../../releases) or build it yourself:
 
 ```bash
 # Option 1: Download from releases
-wget https://github.com/teodoramz/tuoni-plugin-test/releases/latest/download/ntp-listener-1.0.0.jar
+wget https://github.com/teodoramz/tuoni-ntp-listener/releases/latest/download/ntp-listener-0.1.0.jar
 
 # Option 2: Build from source
 ./gradlew listenerJar
-# Output: build/libs/ntp-listener-1.0.0.jar
+# Output: build/libs/ntp-listener-0.1.0.jar
 ```
 
 Deploy to Tuoni:
 
 ```bash
-cp ntp-listener-1.0.0.jar /srv/tuoni/plugins/server/
+cp ntp-listener-0.1.0.jar /srv/tuoni/plugins/server/
 docker restart tuoni-server
 ```
 
@@ -161,7 +161,6 @@ Then in the Tuoni UI (https://localhost:12702):
 5. Go to **Payloads** → **Generate** → select the NTP listener
 6. Deploy the generated payload to the target
 
-A pre-built JAR is also included in `release/ntp-listener-1.0.0.jar`.
 
 ### Building Agents from Source
 
